@@ -1,0 +1,24 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "canieatit",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    { "pattern": "canieatit.cloudcold.top", "custom_domain": true }
+  ],
+  "build": {
+    "command": "node build-assets.mjs",
+    "watch_dir": ["../public", "build-assets.mjs"]
+  },
+  "assets": { "directory": "./.assets" },
+  "durable_objects": {
+    "bindings": [
+      { "name": "LOBBY", "class_name": "GameLobby" }
+    ]
+  },
+  "migrations": [
+    { "tag": "v1", "new_sqlite_classes": ["GameLobby"] }
+  ]
+}

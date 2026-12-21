@@ -2,6 +2,8 @@
 
 一台机器、一个 Node.js 进程就能开桌。Node 同时提供网页、WebSocket 联机和 SQLite 存档。前端无需构建，静态站点托管本身无法承担联机服务。
 
+想让 Cloudflare 托管页面、联机和战绩，可以直接看 [Workers 部署指南](../workers/README.md)。下文介绍自建 Node 服务。
+
 [本机试玩](#本机试玩) · [部署到域名](#部署到域名) · [备份与升级](#备份与升级) · [开发与测试](#开发与测试) · [English](#english)
 
 ## 本机试玩
@@ -130,6 +132,8 @@ npm run test:ui
 - [CI](../.github/workflows/ci.yml) 在 Node.js 22 和 24 上运行单元和联机测试，并在 24 上补跑 Chromium 布局和多人流程。Linux 系统缺少浏览器依赖时，可参考 [Playwright 的 CI 指南](https://playwright.dev/docs/ci) 使用 `npx playwright install --with-deps chromium`。
 
 ## English
+
+For serverless hosting, see the [Cloudflare Workers guide](../workers/README.md#english).
 
 Use Node.js 24 (minimum 22.13). Run `npm ci` and `npm start`, then open [the game](http://127.0.0.1:3987/) in two separate browser profiles. Each profile represents one player.
 

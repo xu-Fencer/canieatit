@@ -33,6 +33,12 @@ jobs:
       - run: npm test
       - name: Check that the card gallery matches the game
         run: node scripts/gallery.mjs && git diff --exit-code -- docs/media/deck.svg
+      - name: Build and test the Worker locally
+        if: matrix.node == 24
+        working-directory: workers
+        env:
+          WRANGLER_SEND_METRICS: "false"
+        run: npm ci && npm test
       - name: Install Chromium and Linux dependencies
         if: matrix.node == 24
         run: npx playwright install --with-deps chromium

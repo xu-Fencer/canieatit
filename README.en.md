@@ -15,6 +15,8 @@
 
 ## First round
 
+Play on the [original site](https://hhh.cloudcold.top/canieatit/) or the [Cloudflare site](https://canieatit.cloudcold.top/). Each has its own rooms, identities and history. Share the invite link so everyone joins the same site.
+
 1. **Take a seat.** Tap 创建房间 to create a room. Share the invite link, or have your friends tap 加入房间 and enter the four-digit code. Sit clockwise. No accounts.
 2. **Ask out loud.** Everyone gets the same 24 candidates. You can see your friends’ secret cards, but your own is a question mark. Ask questions the table can answer with yes or no.
 3. **Narrow it down.** Tap a card to rule it out. Tap again to restore it. Only your device sees those choices.
@@ -46,7 +48,8 @@ npm start
 
 Open [localhost](http://127.0.0.1:3987/) in a regular window and a private window. Tabs sharing browser storage also share an identity. To connect phones, follow the [HTTPS and WebSocket setup](docs/self-hosting.md#english).
 
-- [The server](server.mjs) masks each player’s own answer before sending state. A disconnected seat is held for three minutes. Restarting the process ends in-progress games.
+- [Shared game logic](game.mjs) masks each player's own answer before sending state. Both deployments reserve disconnected seats for three minutes. Restarting the [Node server](server.mjs) ends in-progress games.
+- [Deploy on Cloudflare Workers](workers/README.md#english) to use a custom domain without running a server. A SQLite-backed Durable Object restores rooms when it wakes.
 - [The client](public/app.js) stores a random ID and local eliminations. Clearing site data breaks the association with past results.
 - SQLite keeps profiles and completed games. At 100 identities, new arrivals replace the least recently seen inactive identity.
 - Run `npm test` for core tests. Then run `npx playwright install chromium`, `npm run test:layout` and `npm run test:ui` for ten viewport sizes and two-, three- and four-seat games.
