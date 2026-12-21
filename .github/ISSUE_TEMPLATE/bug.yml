@@ -1,0 +1,44 @@
+name: 游戏故障 / Bug report
+description: 记录卡牌、布局或联机问题，帮助我们重现现场。
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请隐去房间号、邀请链接、玩家 ID 及其他私人信息。
+        Please remove room codes, invite links and player IDs.
+  - type: textarea
+    id: steps
+    attributes:
+      label: 怎样重现？ / Steps to reproduce
+      description: 请写清谁按了哪个按钮，哪台设备先出现问题。
+      placeholder: |
+        1. 房主在横屏下选择轮流模式，四人入座。
+        2. 玩家 2 发起换轮，玩家 3 点击同一方向。
+        3. …
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: 预期结果和实际结果 / Expected and actual behavior
+      description: 可以附上已遮挡私人信息的截图或短视频。
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: 设备、浏览器及版本 / Device and browser
+      placeholder: Android · Chrome · 横屏
+    validations:
+      required: true
+  - type: dropdown
+    id: hosting
+    attributes:
+      label: 运行环境 / Hosting
+      options:
+        - 在线体验 / Hosted game
+        - 自托管 / Self-hosted
+        - 本机开发 / Local development
+    validations:
+      required: true

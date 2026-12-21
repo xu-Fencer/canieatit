@@ -1,0 +1,23 @@
+name: 玩法或牌组建议 / Idea
+description: 提议新牌组、玩法或界面改进。
+title: "[Idea] "
+body:
+  - type: textarea
+    id: situation
+    attributes:
+      label: 一桌人是在什么场景下玩？ / When would this help?
+      placeholder: 我们三个人在餐厅玩，两台横屏，一台竖屏……
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: 你希望怎样改？ / What would you change?
+      description: 如果是新牌组，可以写几张代表卡和两个能用“是”或“不是”回答的问题。
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: 草图和参考资料 / Sketches and sources
+      description: 如果附带素材，请说明作者、来源和授权方式。
