@@ -15,7 +15,13 @@ const sizes = [
 ]
 async function run(browser, url) {
   const base = url.href
-  const p = await browser.newPage({ viewport: { width: 375, height: 812 }, isMobile: true, hasTouch: true })
+  const p = await browser.newPage({
+    viewport: { width: 375, height: 812 },
+    isMobile: true,
+    hasTouch: true,
+    reducedMotion: 'reduce',
+  })
+  p.setDefaultTimeout(20000)
   const act = (name) =>
     p
       .locator('[data-act="' + name + '"]:visible')
@@ -23,6 +29,8 @@ async function run(browser, url) {
       .tap()
   const wait = async (selector) => p.waitForSelector(selector, { timeout: 8000 })
   const check = async (section) => {
+    console.log('Checking layout:', section)
+    await p.evaluate(() => document.fonts.ready)
     for (const [width, height] of sizes) {
       await p.setViewportSize({ width, height })
       const bounds = await p.evaluate(() => {
