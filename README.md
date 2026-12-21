@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://hhh.cloudcold.top/canieatit/"><strong>开一桌 ↗</strong></a>　 ·　
-  <a href="https://github.com/xu-Fencer/canieatit/releases/tag/v1.0.0">60 秒预告</a>　 ·　
+  <a href="https://github.com/xu-Fencer/canieatit/releases/latest">60 秒预告</a>　 ·　
   <a href="docs/media/deck.svg">翻看 280 张牌</a>　 ·　
   <a href="docs/self-hosting.md">自己部署</a>　 ·　
   <a href="README.en.md">English</a>
@@ -29,7 +29,7 @@
 
 把手机立在桌上。你能看到朋友分别是西瓜、火箭和甜甜圈，轮到自己，只有一个问号。把问题留给桌友，把排除、猜牌和记分交给手机。
 
-[![从提问到揭晓的动画片段，点击查看完整预告](docs/media/teaser.gif)](https://github.com/xu-Fencer/canieatit/releases/tag/v1.0.0)
+[![从提问到揭晓的动画片段，点击查看完整预告](docs/media/teaser.gif)](https://github.com/xu-Fencer/canieatit/releases/latest)
 
 ## 今晚第一局
 
@@ -80,7 +80,7 @@ npm start
 
 ## 制作与署名
 
-中英文标题、卡名与昵称用[站酷快乐体](public/OFL.txt)，界面使用 [Noto Sans SC](public/Noto-OFL.txt)。预告片的两种角色拟声由 [animalese-js](https://github.com/moeru-ai/animalese-js) 驱动，搭配自制音素、Bryan Teoh 的音乐与 Kenney 音效。详见[素材和许可清单](docs/credits.md)。
+中英文标题、卡名与昵称用[站酷快乐体](public/OFL.txt)，界面使用 [Noto Sans SC](public/Noto-OFL.txt)。预告片的两种角色拟声由 [animalese-js](https://github.com/moeru-ai/animalese-js) 自带的 Nova 和 Onyx 音库生成（AI 合成），搭配 Bryan Teoh 的音乐与 Kenney 音效。详见[素材和许可清单](docs/credits.md)。
 
 第三方素材按各自许可使用。仓库未对原创代码、画稿或动画另行授予开放许可。
 

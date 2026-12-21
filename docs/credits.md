@@ -8,22 +8,24 @@ The 60-second stereo mix uses a Creative Commons Zero score and sound effects, t
 
 ## Vocal performances
 
-The voice generator uses [animalese-js](https://github.com/moeru-ai/animalese-js/tree/3ccf98d85309b5f4453c2bf8922155e97d409e2d) by Neko Ayaka, licensed under [MIT](https://github.com/moeru-ai/animalese-js/blob/3ccf98d85309b5f4453c2bf8922155e97d409e2d/LICENSE). It uses a locally synthesized phoneme bank. The mix adjusts speed, placement, and early reflections. The Chinese captions convey the meaning of the vocalizations.
+The voice generator uses [animalese-js](https://github.com/moeru-ai/animalese-js/tree/3ccf98d85309b5f4453c2bf8922155e97d409e2d) by Neko Ayaka, licensed under [MIT](https://github.com/moeru-ai/animalese-js/blob/3ccf98d85309b5f4453c2bf8922155e97d409e2d/LICENSE). The AI-generated performances use the project's [Playground banks](https://github.com/moeru-ai/animalese-js/tree/3ccf98d85309b5f4453c2bf8922155e97d409e2d/apps/playground/public/banks). The yellow card uses Nova with the peppy preset. The rabbit uses Onyx with the jock preset. The library maps Chinese to kana and renders every line with generateSpeech. The mix adds stereo placement and early reflections. The Chinese captions convey the meaning of the vocalizations.
 
-| Line | Caption | Start in seconds | Playback rate |
+| Line | Caption | Start in seconds | Voice |
 | --- | --- | ---: | ---: |
-| 01.wav | 我能吃吗？ | 0.50, 50.50 | 0.87× |
-| 02.wav | 不能！ | 52.16 | 0.84× |
-| 03.wav | 我会动吗？ | 18.36 | 0.87× |
-| 04.wav | 会！ | 20.28 | 0.84× |
-| 05.wav | 我住在海里吗？ | 26.62 | 0.87× |
-| 06.wav | 是的！ | 29.18 | 0.84× |
-| 07.wav | 我是章鱼！ | 37.68 | 0.87× |
-| 08.wav | 猜对啦！ | 40.45 | 0.84× |
-| 10.wav | 是！ | 15.00, 35.18 | 0.84× |
-| 12.wav | 能！ | 2.17 | 0.84× |
-| 16.wav | 我有八只脚吗？ | 32.20 | 0.91× |
-| 17.wav | 不是！ | 16.50 | 0.84× |
+| 01.wav | 我能吃吗？ | 0.50 | ja-nova |
+| 02.wav | 能！ | 2.17 | ja-onyx |
+| 03.wav | 是！ | 15.00 | ja-nova |
+| 04.wav | 不是！ | 16.50 | ja-onyx |
+| 05.wav | 我会动吗？ | 18.36 | ja-nova |
+| 06.wav | 会！ | 20.28 | ja-onyx |
+| 07.wav | 我住在海里吗？ | 26.62 | ja-nova |
+| 08.wav | 是的！ | 29.18 | ja-onyx |
+| 09.wav | 我有八只脚吗？ | 32.20 | ja-nova |
+| 10.wav | 是！ | 35.18 | ja-onyx |
+| 11.wav | 我是章鱼！ | 37.68 | ja-nova |
+| 12.wav | 猜对啦！ | 40.45 | ja-onyx |
+| 13.wav | 我能吃吗？ | 50.50 | ja-nova |
+| 14.wav | 不能！ | 52.16 | ja-onyx |
 
 ## Sound effects
 

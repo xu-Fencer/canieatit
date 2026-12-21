@@ -4,14 +4,14 @@
 
 **A face-to-face guessing game for 2–4 players.** One phone each, one shared table. The game UI is in Simplified Chinese. Ask your questions in any language.
 
-[Play in your browser](https://hhh.cloudcold.top/canieatit/) · [60-second trailer and subtitles](https://github.com/xu-Fencer/canieatit/releases/tag/v1.0.0) · [All 280 cards](docs/media/deck.svg) · [Self-host](docs/self-hosting.md#english) · [中文](README.md)
+[Play in your browser](https://hhh.cloudcold.top/canieatit/) · [60-second trailer and subtitles](https://github.com/xu-Fencer/canieatit/releases/latest) · [All 280 cards](docs/media/deck.svg) · [Self-host](docs/self-hosting.md#english) · [中文](README.md)
 
 > “Am I edible?” Yes.<br>
 > “Can I move?” Yes.<br>
 > “Do I have eight legs?”<br>
 > Someone across the table starts counting.
 
-[![Can I Eat It? Trailer highlights](docs/media/teaser.gif)](https://github.com/xu-Fencer/canieatit/releases/tag/v1.0.0)
+[![Can I Eat It? Trailer highlights](docs/media/teaser.gif)](https://github.com/xu-Fencer/canieatit/releases/latest)
 
 ## First round
 
@@ -55,4 +55,4 @@ Open [localhost](http://127.0.0.1:3987/) in a regular window and a private windo
 
 Start with the [gallery](docs/media/deck.svg) and [contribution notes](CONTRIBUTING.md#english). Each doodle is made of SVG paths. Stable card IDs keep old results readable.
 
-Typography uses [ZCOOL KuaiLe](public/OFL.txt) and [Noto Sans SC](public/Noto-OFL.txt). The trailer uses custom phonemes synthesized with [animalese-js](https://github.com/moeru-ai/animalese-js), music by Bryan Teoh and sound effects by Kenney. See [credits](docs/credits.md) for details. Third-party licenses cover their respective materials. No separate open license is granted for the original code, artwork or animation.
+Typography uses [ZCOOL KuaiLe](public/OFL.txt) and [Noto Sans SC](public/Noto-OFL.txt). The trailer uses AI-generated voices from the Nova and Onyx banks bundled with [animalese-js](https://github.com/moeru-ai/animalese-js), music by Bryan Teoh and sound effects by Kenney. See [credits](docs/credits.md) for details. Third-party licenses cover their respective materials. No separate open license is granted for the original code, artwork or animation.
