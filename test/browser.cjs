@@ -23,8 +23,13 @@ async function withBrowser({ url, useWebkit = false }, run) {
     }
     await run(browser, new URL(url))
   } finally {
-    if (app) await new Promise((resolve) => app.close(resolve))
-    await browser.close()
+    // Close pages first so reconnecting clients and speculative HTTP
+    // connections cannot hold the server open during teardown.
+    try {
+      await browser.close()
+    } finally {
+      if (app) await new Promise((resolve) => app.close(resolve))
+    }
   }
 }
 
