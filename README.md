@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://hhh.cloudcold.top/canieatit/"><img src="docs/media/banner.png" width="100%" alt="能吃吗 · Can I Eat It? 一桌人，一人一部手机"></a>
+  <a href="https://canieatit.cloudcold.top/"><img src="docs/media/banner.png" width="100%" alt="能吃吗 · Can I Eat It? 一桌人，一人一部手机"></a>
 </p>
 
 <h1 align="center">全桌都知道你是谁，只有你不知道。</h1>
@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://hhh.cloudcold.top/canieatit/"><strong>开一桌 ↗</strong></a>　 ·　
+  <a href="https://canieatit.cloudcold.top/"><strong>开一桌 ↗</strong></a>　 ·　
   <a href="https://github.com/xu-Fencer/canieatit/releases/latest">60 秒预告</a>　 ·　
   <a href="docs/media/deck.svg">翻看 280 张牌</a>　 ·　
   <a href="docs/self-hosting.md">自己部署</a>　 ·　
@@ -33,9 +33,9 @@
 
 ## 今晚第一局
 
-可以在[原站](https://hhh.cloudcold.top/canieatit/)或 [Cloudflare 站](https://canieatit.cloudcold.top/)开桌。两个站点的房间、玩家身份和战绩各自独立。把邀请链接发给桌友，就能进到同一个站点。
+在 [Cloudflare 站](https://canieatit.cloudcold.top/)开桌，把邀请链接发给桌友即可。若使用[原站](https://hhh.cloudcold.top/canieatit/)，请让所有桌友进入同一个站点。两个站点的房间、玩家身份和战绩各自独立。
 
-1. **入座。** 一个人[创建房间](https://hhh.cloudcold.top/canieatit/)，其余人点邀请链接或输入四位房间号。按现实中的顺时针方向坐好。无需注册。
+1. **入座。** 一个人[创建房间](https://canieatit.cloudcold.top/)，其余人点邀请链接或输入四位房间号。按现实中的顺时针方向坐好。无需注册。
 2. **问一句。** 房主选择牌组并发牌。每人面前是同样的 24 张候选牌，每个人要猜的答案不同。只能问桌友能用“是”或“不是”回答的问题。
 3. **翻几张。** 点掉不符合线索的牌，再点就能恢复。排除动作只有自己看得见。
 4. **大胆猜。** 点「我要猜！」再选一张。第一个猜中自己的人获胜。每人三颗心，猜错扣一颗，冷却 15 秒。全桌都用完则平局。
@@ -88,4 +88,4 @@ npm start
 
 第三方素材按各自许可使用。仓库未对原创代码、画稿或动画另行授予开放许可。
 
-<p align="center"><a href="https://hhh.cloudcold.top/canieatit/"><strong>把手机立好，问出第一句 ↗</strong></a></p>
+<p align="center"><a href="https://canieatit.cloudcold.top/"><strong>把手机立好，问出第一句 ↗</strong></a></p>

@@ -1,10 +1,10 @@
-[![Can I Eat It?](docs/media/banner.png)](https://hhh.cloudcold.top/canieatit/)
+[![Can I Eat It?](docs/media/banner.png)](https://canieatit.cloudcold.top/)
 
 # Everyone knows what you are. Except you.
 
 **A face-to-face guessing game for 2–4 players.** One phone each, one shared table. The game UI is in Simplified Chinese. Ask your questions in any language.
 
-[Play in your browser](https://hhh.cloudcold.top/canieatit/) · [60-second trailer and subtitles](https://github.com/xu-Fencer/canieatit/releases/latest) · [All 280 cards](docs/media/deck.svg) · [Self-host](docs/self-hosting.md#english) · [中文](README.md)
+[Play in your browser](https://canieatit.cloudcold.top/) · [60-second trailer and subtitles](https://github.com/xu-Fencer/canieatit/releases/latest) · [All 280 cards](docs/media/deck.svg) · [Self-host](docs/self-hosting.md#english) · [中文](README.md)
 
 > “Am I edible?” Yes.<br>
 > “Can I move?” Yes.<br>
@@ -15,7 +15,7 @@
 
 ## First round
 
-Play on the [original site](https://hhh.cloudcold.top/canieatit/) or the [Cloudflare site](https://canieatit.cloudcold.top/). Each has its own rooms, identities and history. Share the invite link so everyone joins the same site.
+Open the [Cloudflare site](https://canieatit.cloudcold.top/) and share the invite link with your friends. The [original site](https://hhh.cloudcold.top/canieatit/) has its own rooms, player identities, and match history.
 
 1. **Take a seat.** Tap 创建房间 to create a room. Share the invite link, or have your friends tap 加入房间 and enter the four-digit code. Sit clockwise. No accounts.
 2. **Ask out loud.** Everyone gets the same 24 candidates. You can see your friends’ secret cards, but your own is a question mark. Ask questions the table can answer with yes or no.
